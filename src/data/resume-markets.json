@@ -1,0 +1,50 @@
+{
+  "us": {
+    "label": { "fr": "États-Unis", "en": "United States" },
+    "title": "Data Science Intern",
+    "summary": "Fourth-year computer engineering student at CESI La Rochelle and data engineering apprentice at SNCF Voyageurs. I automate railway data flows and translate operational rules into allocation algorithms. I’m interested in data science projects that apply analytics or optimization to operational decisions.",
+    "availability": "Available July 12, 2027 for at least 12 weeks",
+    "skillOrder": ["data", "math", "software"],
+    "projectOrder": ["planning", "quotas", "disruptions"]
+  },
+  "uk": {
+    "label": { "fr": "Royaume-Uni", "en": "United Kingdom" },
+    "title": "Data Science and Analytics Intern",
+    "summary": "Fourth-year computer engineering student at CESI La Rochelle and data engineering apprentice at SNCF Voyageurs. I bring experience in railway planning data, Power BI reporting and constrained allocation. I’m seeking an internship in applied analytics, data science or operational research.",
+    "availability": "Available from 12 July 2027 for at least 12 weeks",
+    "skillOrder": ["data", "math", "software"],
+    "projectOrder": ["planning", "quotas", "disruptions"]
+  },
+  "in": {
+    "label": { "fr": "Inde", "en": "India" },
+    "title": "Data Engineering and Data Science Intern",
+    "summary": "Fourth-year computer engineering student at CESI La Rochelle and data engineering apprentice at SNCF Voyageurs. I work on data pipelines and railway decision-support software. I’m looking to apply my Python, SQL and algorithmic problem-solving skills to data engineering or data science projects.",
+    "availability": "Available from 12 July 2027 for at least 12 weeks",
+    "skillOrder": ["data", "software", "math"],
+    "projectOrder": ["planning", "disruptions", "quotas"]
+  },
+  "cn": {
+    "label": { "fr": "Chine", "en": "China" },
+    "title": "Data Engineering and Applied AI Intern",
+    "summary": "Fourth-year computer engineering student at CESI La Rochelle and data engineering apprentice at SNCF Voyageurs. My work spans railway data integration and a Python decision-support application for transport disruptions. I’m interested in data engineering and applied AI for operational systems.",
+    "availability": "Available from 12 July 2027 for at least 12 weeks",
+    "skillOrder": ["data", "software", "math"],
+    "projectOrder": ["disruptions", "planning", "quotas"]
+  },
+  "my": {
+    "label": { "fr": "Malaisie", "en": "Malaysia" },
+    "title": "Data Analytics and Data Engineering Intern",
+    "summary": "Fourth-year computer engineering student at CESI La Rochelle and data engineering apprentice at SNCF Voyageurs. I automate flows from scheduling systems to Power BI and work on tools for capacity allocation. I’m seeking an internship in analytics, business intelligence or data engineering.",
+    "availability": "Available from 12 July 2027 for at least 12 weeks",
+    "skillOrder": ["data", "math", "software"],
+    "projectOrder": ["planning", "quotas", "disruptions"]
+  },
+  "ro": {
+    "label": { "fr": "Roumanie", "en": "Romania" },
+    "title": "Data Engineering and Optimization Intern",
+    "summary": "Fourth-year computer engineering student at CESI La Rochelle and data engineering apprentice at SNCF Voyageurs. My railway projects cover planning data pipelines, constrained booking allocation and disruption management. I’m seeking work that combines data engineering with optimization or operations research.",
+    "availability": "Available from 12 July 2027 for at least 12 weeks",
+    "skillOrder": ["math", "data", "software"],
+    "projectOrder": ["quotas", "planning", "disruptions"]
+  }
+}

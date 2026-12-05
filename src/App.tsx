@@ -26,6 +26,12 @@ export default function App() {
       : 'Hémérick Morié — International Data Engineering Internship';
   }, [lang]);
 
+  useEffect(() => {
+    if (window.location.hash === '#cv') {
+      document.getElementById('cv')?.scrollIntoView();
+    }
+  }, []);
+
   return (
     <>
       <a className="skip-link" href="#main">{lang === 'fr' ? 'Aller au contenu' : 'Skip to content'}</a>
@@ -33,7 +39,7 @@ export default function App() {
       <main id="main">
         <Hero lang={lang} />
         <ExperienceSection lang={lang} />
-        <Resume key={lang} lang={lang} />
+        <Resume lang={lang} />
         <EducationSection lang={lang} />
         <InteractiveLab lang={lang} />
         <ResearchVision lang={lang} />
