@@ -2,6 +2,37 @@ import { ArrowUpRight } from 'lucide-react';
 import { personalInfo } from '../data/content';
 import type { Language } from '../types';
 
+const researchInterests = {
+  fr: [
+    {
+      title: 'Apprentissage automatique et incertitude',
+      description: 'Évaluer la fiabilité des prévisions lorsque les données sont rares, bruitées ou évoluent dans le temps.',
+    },
+    {
+      title: 'Optimisation sous contraintes',
+      description: 'Explorer des méthodes pour allouer des ressources et planifier des activités en tenant compte des coûts, des capacités et des délais.',
+    },
+    {
+      title: 'Optimisation guidée par l’apprentissage',
+      description: 'Étudier comment des modèles appris sur des données peuvent aider un solveur à trouver plus vite de bonnes solutions tout en respectant les contraintes.',
+    },
+  ],
+  en: [
+    {
+      title: 'Machine learning and uncertainty',
+      description: 'Assessing how reliable predictions are when data is scarce, noisy, or changes over time.',
+    },
+    {
+      title: 'Constrained optimization',
+      description: 'Exploring ways to allocate resources and schedule activities under cost, capacity, and time constraints.',
+    },
+    {
+      title: 'Learning-guided optimization',
+      description: 'Studying how learned models can help solvers find good solutions faster while satisfying constraints.',
+    },
+  ],
+};
+
 export function ResearchVision({ lang }: { lang: Language }) {
   const fr = lang === 'fr';
   const subject = fr ? 'Échange sur un projet de thèse CIFRE' : 'Discussion about a CIFRE PhD project';
@@ -21,19 +52,14 @@ export function ResearchVision({ lang }: { lang: Language }) {
             {fr ? 'Échanger sur un sujet de thèse' : 'Discuss a PhD topic'} <ArrowUpRight size={16} aria-hidden="true" />
           </a>
         </div>
-        <article className="portfolio-card research-card">
-          <h3>{fr ? 'Replanifier un réseau sous perturbations' : 'Rescheduling a network under disruption'}</h3>
-          <p>
-            {fr
-              ? 'L’apprentissage automatique peut-il anticiper les retards en cascade et aider un solveur à trouver plus vite un plan de transport réalisable ?'
-              : 'Can machine learning predict cascading delays and help an optimization solver find a feasible transport plan faster?'}
-          </p>
-          <p>
-            {fr
-              ? 'Une piste serait de comparer, sur les mêmes scénarios simulés, un solveur d’optimisation seul et un solveur guidé par des prévisions de retards. Je mesurerais le temps de calcul, le retard cumulé et le respect des contraintes de capacité.'
-              : 'I would test an optimization solver with and without delay predictions on the same simulated scenarios, measuring runtime, total delay, and whether the schedules satisfy capacity constraints.'}
-          </p>
-        </article>
+        <ul className="portfolio-card research-interests" aria-label={fr ? 'Axes de recherche' : 'Research interests'}>
+          {researchInterests[lang].map(({ title, description }) => (
+            <li key={title}>
+              <h3>{title}</h3>
+              <p>{description}</p>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
   );
