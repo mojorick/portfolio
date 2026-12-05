@@ -27,7 +27,7 @@ export function Hero({ lang }: { lang: Language }) {
           </div>
         </div>
         <figure className="hero-photo">
-          <img src={personalInfo.photo} alt={personalInfo.shortName} width="768" height="1024" fetchPriority="high" />
+          <img src={personalInfo.photo} alt={personalInfo.shortName} width="1122" height="1402" fetchPriority="high" />
           <figcaption><MapPin size={15} aria-hidden="true" />{personalInfo.location}</figcaption>
         </figure>
       </div>
