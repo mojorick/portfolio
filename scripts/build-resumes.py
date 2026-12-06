@@ -19,7 +19,7 @@ from reportlab.platypus import Paragraph, SimpleDocTemplate
 
 ROOT = Path(__file__).resolve().parents[1]
 MARKETS_FILE = ROOT / "src/data/resume-markets.json"
-NAME = "Josué Hémérick MORIÉ"
+NAME = "MORIE Josue Hemerick"
 EMAIL = "josuehemerick.morie@viacesi.fr"
 PORTFOLIO = "https://hemerickmorie.com/"
 GITHUB = "https://github.com/mojorick"

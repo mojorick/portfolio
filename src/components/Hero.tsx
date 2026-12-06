@@ -10,7 +10,7 @@ export function Hero({ lang }: { lang: Language }) {
       <div className="site-shell hero-grid">
         <div className="hero-copy">
           <p className="section-kicker">{fr ? 'Stage de mobilité internationale' : 'International internship'}</p>
-          <h1>{personalInfo.givenNames} <span>{personalInfo.familyName}</span></h1>
+          <h1>{personalInfo.familyName} <span>{personalInfo.givenNames}</span></h1>
           <p className="hero-role">{fr ? 'Data Engineer en alternance' : 'Data Engineering Apprentice'}</p>
           <p className="hero-summary">
             {fr
@@ -27,7 +27,7 @@ export function Hero({ lang }: { lang: Language }) {
           </div>
         </div>
         <figure className="hero-photo">
-          <img src={personalInfo.photo} alt={personalInfo.shortName} width="1122" height="1402" fetchPriority="high" />
+          <img src={personalInfo.photo} alt={personalInfo.name} width="1122" height="1402" fetchPriority="high" />
           <figcaption><MapPin size={15} aria-hidden="true" />{personalInfo.location}</figcaption>
         </figure>
       </div>

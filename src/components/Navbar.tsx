@@ -1,3 +1,4 @@
+import { personalInfo } from '../data/content';
 import type { Language } from '../types';
 
 export function Navbar({ lang, setLang }: { lang: Language; setLang: (language: Language) => void }) {
@@ -6,7 +7,7 @@ export function Navbar({ lang, setLang }: { lang: Language; setLang: (language: 
   return (
     <header className="site-header">
       <div className="site-shell header-inner">
-        <a href="#top" className="site-wordmark">Hémérick Morié</a>
+        <a href="#top" className="site-wordmark">{personalInfo.name}</a>
         <nav aria-label={fr ? 'Navigation principale' : 'Main navigation'} className="site-nav">
           <a href="#experience">{fr ? 'Expérience' : 'Experience'}</a>
           <a href="#cv">{fr ? 'CV' : 'Résumé'}</a>

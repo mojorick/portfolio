@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Download, FileText } from 'lucide-react';
+import { personalInfo } from '../data/content';
 import markets from '../data/resume-markets.json';
 import type { Language } from '../types';
 
@@ -26,7 +27,7 @@ export function Resume({ lang }: { lang: Language }) {
   const filename = `/cv/hemerick-morie-${selected}`;
   const pdfUrl = `${filename}.pdf`;
   const label = selected === 'en' || selected === 'fr' ? generalLabels[selected][lang] : markets[selected].label[lang];
-  const pdfTitle = `${fr ? 'CV de Hémérick Morié' : 'Hémérick Morié’s résumé'} · ${label}`;
+  const pdfTitle = `${fr ? 'CV' : 'Résumé'} · ${personalInfo.name} · ${label}`;
 
   function selectResume(id: ResumeId) {
     setChoice(id);

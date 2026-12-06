@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { personalInfo } from './data/content';
 import type { Language } from './types';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
@@ -22,8 +23,8 @@ export default function App() {
     window.history.replaceState(window.history.state, '', url);
     document.documentElement.lang = lang;
     document.title = lang === 'fr'
-      ? 'Hémérick Morié — Stage international en data engineering'
-      : 'Hémérick Morié — International Data Engineering Internship';
+      ? `${personalInfo.name} — Stage international en data engineering`
+      : `${personalInfo.name} — International Data Engineering Internship`;
   }, [lang]);
 
   useEffect(() => {

@@ -1,11 +1,10 @@
-const givenNames = 'Josué Hémérick';
-const familyName = 'MORIÉ';
+const givenNames = 'Josue Hemerick';
+const familyName = 'MORIE';
 
 export const personalInfo = {
   givenNames,
   familyName,
-  name: `${givenNames} ${familyName}`,
-  shortName: 'Hémérick Morié',
+  name: `${familyName} ${givenNames}`,
   email: 'josuehemerick.morie@viacesi.fr',
   location: 'Nantes & La Rochelle, France',
   linkedin: 'https://www.linkedin.com/in/josu%C3%A9-h%C3%A9m%C3%A9rick-mori%C3%A9-891166336/',

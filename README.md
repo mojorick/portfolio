@@ -1,4 +1,4 @@
-# Portfolio de Hémérick Morié
+# Portfolio de MORIE Josue Hemerick
 
 Portfolio bilingue réalisé avec React, TypeScript et Vite.
 
