@@ -27,14 +27,14 @@ LOCATION = "Nantes, France"
 PHONE = "+33 6 21 64 93 10"
 
 SKILLS = {
-    "data": "Data and analytics: Python, SQL, PostgreSQL, MySQL, Power BI, Excel/VBA, data pipeline automation.",
-    "math": "Applied mathematics: Linear algebra, probability, algorithms, constrained optimization.",
-    "software": "Software development: React, TypeScript, PHP, Symfony, Laravel, Git.",
+    "data": "Data analysis: Python, SQL, PostgreSQL, MySQL, Power BI, Excel/VBA.",
+    "math": "Operations research: constrained optimization, resource allocation, shortest paths.",
+    "software": "Software development: Git, TypeScript, React, PHP, Symfony.",
 }
 PROJECTS = {
-    "planning": "Automated data flows from railway scheduling systems (Hastus and OSCAR) to Power BI and worked on data models for planning reports.",
-    "quotas": "Developed a group-booking algorithm in Excel/VBA that accounts for fare rules, changing seat availability and adjacent seating.",
-    "disruptions": "Completed most of the redesign of a railway disruption management tool, from software architecture to implementation in Python and React/TypeScript. The tool supports real-time changes to transport plans during disruptions.",
+    "planning": "Automated data transfers from Hastus and OSCAR to Power BI and helped model railway scheduling data for planning reports.",
+    "quotas": "Helped design an Excel/VBA algorithm to allocate seats for group bookings under fare rules, changing availability and adjacent seating requirements.",
+    "disruptions": "Redesigned the architecture and rebuilt much of a Python and React/TypeScript tool for adjusting train schedules in real time during disruptions.",
 }
 
 INK = "#162335"
@@ -68,13 +68,17 @@ def resume_content(market):
         *[("bullet", PROJECTS[project]) for project in market["projectOrder"]],
         ("role", "Web Development Intern | Jolipixel"),
         ("meta", "Saint-Nazaire, France | April – August 2025"),
-        ("bullet", "Helped build and maintain custom websites, including WordPress customization and web development in PHP with Symfony."),
+        ("bullet", "Customized WordPress sites and developed web applications with PHP and Symfony."),
         ("heading", "Education"),
         ("role", "Engineering Degree in Computer Science (in progress) | CESI La Rochelle"),
         ("meta", "October 2024 – expected September 2028"),
-        ("body", "Academic project: Built an internship management platform with Laravel and MySQL, including authentication, job postings and application management."),
-        ("role", "Preparatory Classes in Mathematics and Physics (MPSI, MP*) | INP-HB"),
+        ("body", "Planned final-year specialization in Artificial Intelligence (AI)."),
+        ("role", "Mathematics and Physics Preparatory Program (MPSI / MP*) | INP-HB"),
         ("meta", "Yamoussoukro, Côte d’Ivoire | September 2022 – April 2024"),
+        ("body", "Two years of intensive study in linear algebra, mathematical analysis and probability."),
+        ("heading", "Personal Projects"),
+        ("bullet", "Simulated rail disruptions and used Dijkstra’s algorithm to find the fastest available route."),
+        ("bullet", "Built an interactive 2D matrix demo to visualize eigenvectors, a key concept in principal component analysis (PCA)."),
         ("heading", "Languages"),
         ("body", "French: Native | English: CEFR B1 (TOEIC 615)"),
     ]
@@ -130,8 +134,8 @@ def write_docx(path, market, content, page_size, portfolio_url):
     for name in ("Normal", "Title", "Subtitle", "Heading 1", "List Bullet"):
         doc.styles[name].font.name = "Arial"
     normal = doc.styles["Normal"]
-    normal.font.size = Pt(10)
-    normal.paragraph_format.line_spacing = 1.06
+    normal.font.size = Pt(10.5)
+    normal.paragraph_format.line_spacing = 1.1
     normal.paragraph_format.space_after = Pt(3)
     title = doc.styles["Title"]
     title.font.size = Pt(23)
@@ -141,15 +145,17 @@ def write_docx(path, market, content, page_size, portfolio_url):
     subtitle = doc.styles["Subtitle"]
     subtitle.font.size = Pt(12)
     subtitle.font.bold = True
+    subtitle.font.italic = False
+    subtitle.font.color.rgb = RGBColor.from_string("162335")
     subtitle.paragraph_format.space_after = Pt(4)
     heading = doc.styles["Heading 1"]
     heading.font.size = Pt(11)
     heading.font.bold = True
     heading.font.color.rgb = RGBColor.from_string("162335")
-    heading.paragraph_format.space_before = Pt(8)
+    heading.paragraph_format.space_before = Pt(11)
     heading.paragraph_format.space_after = Pt(2)
     bullets = doc.styles["List Bullet"]
-    bullets.font.size = Pt(10)
+    bullets.font.size = Pt(10.5)
     bullets.paragraph_format.space_after = Pt(2)
 
     doc.add_paragraph(NAME, "Title")
@@ -168,7 +174,11 @@ def write_docx(path, market, content, page_size, portfolio_url):
         if kind in {"role", "meta"}:
             paragraph.paragraph_format.keep_with_next = True
         if kind == "role":
+            paragraph.paragraph_format.space_before = Pt(4)
             paragraph.runs[0].bold = True
+        if kind == "meta":
+            paragraph.runs[0].font.size = Pt(10)
+            paragraph.runs[0].font.color.rgb = RGBColor.from_string("414A56")
     doc.save(path)
 
 

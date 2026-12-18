@@ -48,8 +48,8 @@ export const education = [
       en: 'Two-year mathematics and physics program · MPSI then MP*',
     },
     description: {
-      fr: 'Deux années à l’INP-HB m’ont donné des bases solides en algèbre linéaire, analyse, physique et algorithmique. J’utilise ce socle pour modéliser des problèmes, poser des hypothèses et comprendre les méthodes d’optimisation et d’apprentissage automatique.',
-      en: 'Two years at INP-HB gave me a strong grounding in linear algebra, mathematical analysis, physics, and algorithms. I draw on that foundation to model problems, state assumptions, and understand optimization and machine learning methods.',
+      fr: 'À l’INP-HB, j’ai approfondi l’algèbre linéaire, l’analyse et les probabilités. Ces deux années de prépa m’aident aujourd’hui à modéliser des problèmes d’optimisation et à comprendre les méthodes d’apprentissage automatique.',
+      en: 'Two years of intensive study at INP-HB gave me a strong foundation in linear algebra, mathematical analysis and probability. I use that foundation to model optimization problems and understand machine learning methods.',
     },
     topics: {
       fr: [
@@ -79,13 +79,13 @@ export const education = [
         'Génie logiciel : modéliser un système, structurer une application et développer ses fonctionnalités.',
         'Données : concevoir un modèle relationnel, interroger une base avec SQL et exploiter les résultats.',
         'Systèmes distribués : raisonner sur les échanges entre composants d’une application.',
-        'Projet d’A2 au CESI Saint-Nazaire : conception d’une plateforme de gestion des stages avec Laravel et MySQL, avec authentification et gestion des offres et des candidatures.',
+        'Je prévois de me spécialiser en intelligence artificielle en dernière année du cycle ingénieur.',
       ],
       en: [
         'Software engineering: modeling systems, structuring applications, and implementing features.',
         'Data: designing relational models, querying databases with SQL, and working with the results.',
         'Distributed systems: reasoning about how application components communicate.',
-        'Second-year project at CESI Saint-Nazaire: designed an internship management platform with Laravel and MySQL, including authentication, job postings, and application management.',
+        'I plan to specialize in artificial intelligence in the final year of my engineering degree.',
       ],
     },
     location: 'La Rochelle, France',
